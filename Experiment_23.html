@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 23</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 23. Website Maintenance: Content Update, Link Checking and Validation</h1>
+<h2>File: Exp23.py</h2><pre><code># linkcheck.py
+import os, sys
+from html.parser import HTMLParser
+
+class Checker(HTMLParser):
+    def __init__(self):
+        HTMLParser.__init__(self)
+        self.links = []
+        self.noalt = 0
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == &quot;a&quot; and &quot;href&quot; in a:
+            self.links.append(a[&quot;href&quot;])
+        if tag == &quot;img&quot; and not a.get(&quot;alt&quot;):
+            self.noalt += 1
+
+folder = sys.argv[1]
+c = Checker()
+c.feed(open(folder + &quot;/index.html&quot;).read())
+for link in c.links:
+    if os.path.exists(folder + &quot;/&quot; + link):
+        print(&quot;OK     &quot; + link)
+    else:
+        print(&quot;BROKEN &quot; + link)
+print(&quot;Images without alt text:&quot;, c.noalt)</code></pre>
+<h2>File: Exp23_after_index.html</h2><pre><code>&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;
+&lt;a href=&quot;courses.html&quot;&gt;Courses&lt;/a&gt;
+&lt;a href=&quot;contact.html&quot;&gt;Contact&lt;/a&gt;
+&lt;img src=&quot;logo.svg&quot; alt=&quot;College logo&quot;&gt;
+&lt;p&gt;Admissions open 2026&lt;/p&gt;</code></pre>
+<h2>File: Exp23_before_index.html</h2><pre><code>&lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;
+&lt;a href=&quot;courses.htm&quot;&gt;Courses&lt;/a&gt;
+&lt;a href=&quot;contcat.html&quot;&gt;Contact&lt;/a&gt;
+&lt;img src=&quot;logo.svg&quot;&gt;
+&lt;p&gt;Admissions open 2025&lt;/p&gt;</code></pre>
+</body>
+</html>

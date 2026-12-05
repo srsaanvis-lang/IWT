@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 11</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 11. Inline, Internal and External CSS</h1>
+<h2>File: Exp11.html</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;CSS Types&lt;/title&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;Exp11_style.css&quot;&gt;
+&lt;style&gt;
+h2 { color: green; font-size: 28px; }
+.note { background: lightyellow; padding: 10px; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;External CSS Heading&lt;/h1&gt;
+&lt;h2&gt;Internal CSS Heading&lt;/h2&gt;
+&lt;p style=&quot;color: blue; font-size: 20px;&quot;&gt;This paragraph uses inline CSS.&lt;/p&gt;
+&lt;p class=&quot;note&quot;&gt;This paragraph uses a class selector.&lt;/p&gt;
+&lt;p class=&quot;text&quot;&gt;Typography: font family, size, spacing and alignment applied from the external file.&lt;/p&gt;
+&lt;p style=&quot;width: 50%; background: rgb(255, 205, 210);&quot;&gt;Width in percent and colour in rgb.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<h2>File: Exp11_style.css</h2><pre><code>body {
+  font-family: Verdana;
+  margin: 30px;
+}
+h1 {
+  color: darkred;
+  text-align: center;
+  text-decoration: underline;
+}
+.text {
+  font-family: Georgia;
+  font-size: 1.2em;
+  letter-spacing: 1px;
+  line-height: 1.8;
+  text-transform: uppercase;
+}</code></pre>
+</body>
+</html>

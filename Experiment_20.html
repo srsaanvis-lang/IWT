@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 20</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 20. Debugging and Validating HTML/CSS using Developer Tools</h1>
+<h2>File: Exp20_buggy.html</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;College Website
+&lt;style&gt;
+nav { background: #333 }
+nav a { colour: white; padding: 10px }
+h1 { text-align: centre; }
+.box { background: #eee; padding: 20px; margin-botom: 10px }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Welcome to Our College&lt;h1&gt;
+&lt;nav&gt;
+  &lt;a href=&quot;hom.html&quot;&gt;Home&lt;/a&gt;
+  &lt;a href=&quot;abuot.html&quot;&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+&lt;div class=&quot;box&quot;&gt;&lt;h2&gt;About&lt;/h2&gt;&lt;p&gt;We are an engineering college.&lt;/div&gt;
+&lt;img src=&quot;campus.svg&quot;&gt;
+&lt;div class=&quot;box&quot; id=&quot;contact&quot;&gt;&lt;h2&gt;Contact&lt;/h2&gt;&lt;p&gt;info@college.edu&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;box&quot; id=&quot;contact&quot;&gt;&lt;h2&gt;Address&lt;/h2&gt;&lt;p&gt;Punjab, India&lt;/p&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<h2>File: Exp20_fixed.html</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;title&gt;College Website&lt;/title&gt;
+&lt;style&gt;
+nav { background: #333; }
+nav a { color: white; padding: 10px; }
+h1 { text-align: center; }
+.box { background: #eee; padding: 20px; margin-bottom: 10px; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Welcome to Our College&lt;/h1&gt;
+&lt;nav&gt;
+  &lt;a href=&quot;index.html&quot;&gt;Home&lt;/a&gt;
+  &lt;a href=&quot;about.html&quot;&gt;About&lt;/a&gt;
+&lt;/nav&gt;
+&lt;div class=&quot;box&quot;&gt;&lt;h2&gt;About&lt;/h2&gt;&lt;p&gt;We are an engineering college.&lt;/p&gt;&lt;/div&gt;
+&lt;img src=&quot;campus.svg&quot; alt=&quot;College campus&quot; width=&quot;400&quot;&gt;
+&lt;div class=&quot;box&quot; id=&quot;contact&quot;&gt;&lt;h2&gt;Contact&lt;/h2&gt;&lt;p&gt;info@college.edu&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;box&quot; id=&quot;address&quot;&gt;&lt;h2&gt;Address&lt;/h2&gt;&lt;p&gt;Punjab, India&lt;/p&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</body>
+</html>

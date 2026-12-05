@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 13</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 13. Product Card Layout using the Box Model</h1>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Product Cards&lt;/title&gt;
+&lt;style&gt;
+* { box-sizing: border-box; }
+body { font-family: Arial; background: #eee; }
+.card {
+  width: 220px;
+  height: 280px;
+  margin: 15px;
+  padding: 15px;
+  border: 2px solid gray;
+  border-radius: 8px;
+  background: white;
+  float: left;
+}
+.card img { width: 100%; height: 100px; }
+.price { color: green; font-size: 20px; font-weight: bold; }
+.card a { display: block; background: #1976d2; color: white; text-align: center; padding: 8px; text-decoration: none; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;img src=&quot;a.svg&quot; alt=&quot;Laptop&quot;&gt;
+  &lt;h3&gt;Laptop&lt;/h3&gt;
+  &lt;p class=&quot;price&quot;&gt;Rs. 55,999&lt;/p&gt;
+  &lt;a href=&quot;#&quot;&gt;Buy Now&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;img src=&quot;b.svg&quot; alt=&quot;Headphones&quot;&gt;
+  &lt;h3&gt;Headphones&lt;/h3&gt;
+  &lt;p class=&quot;price&quot;&gt;Rs. 2,499&lt;/p&gt;
+  &lt;a href=&quot;#&quot;&gt;Buy Now&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;card&quot;&gt;
+  &lt;img src=&quot;c.svg&quot; alt=&quot;Keyboard&quot;&gt;
+  &lt;h3&gt;Keyboard&lt;/h3&gt;
+  &lt;p class=&quot;price&quot;&gt;Rs. 1,799&lt;/p&gt;
+  &lt;a href=&quot;#&quot;&gt;Buy Now&lt;/a&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 12</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 12. Selectors, Specificity and Inheritance</h1>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Student Profile&lt;/title&gt;
+&lt;style&gt;
+body { font-family: Arial; color: navy; }
+p { color: gray; }
+.info { color: blue; }
+#name { color: red; }
+p.info { font-weight: bold; }
+div p { background: lightyellow; }
+ul &gt; li { list-style: square; }
+a[href^=&quot;https&quot;] { color: green; }
+input[type=&quot;text&quot;] { border: 2px solid purple; }
+.last { color: orange !important; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Student Profile&lt;/h1&gt;
+&lt;div&gt;
+  &lt;p&gt;Element selector (gray)&lt;/p&gt;
+  &lt;p class=&quot;info&quot;&gt;Class selector (blue and bold)&lt;/p&gt;
+  &lt;p id=&quot;name&quot; class=&quot;info&quot;&gt;ID selector (red, ID wins over class)&lt;/p&gt;
+  &lt;p class=&quot;last&quot; id=&quot;name&quot;&gt;!important wins over ID (orange)&lt;/p&gt;
+&lt;/div&gt;
+&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;li&gt;CSS&lt;/li&gt;&lt;/ul&gt;
+&lt;a href=&quot;https://example.com&quot;&gt;Secure link&lt;/a&gt; |
+&lt;a href=&quot;page.html&quot;&gt;Normal link&lt;/a&gt;&lt;br&gt;&lt;br&gt;
+&lt;input type=&quot;text&quot; value=&quot;Text box&quot;&gt;
+&lt;input type=&quot;password&quot; value=&quot;12345&quot;&gt;
+&lt;p&gt;Colour of this h1 and list text is inherited from body.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</body>
+</html>

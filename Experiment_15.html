@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiment No. 15</title>
+<style>
+body{font-family:"Times New Roman",serif;margin:0 auto;max-width:900px;padding:16px;background:#fff;color:#000}
+h1{font-size:22px}h2{font-size:16px;margin-top:24px}
+pre{background:#f5f5f5;border:1px solid #ccc;padding:12px;overflow-x:auto;font-family:Consolas,Menlo,monospace;font-size:13px;line-height:1.4}
+</style>
+</head>
+<body>
+<h1>Experiment No. 15. Responsive News Portal using Media Queries</h1>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Daily News&lt;/title&gt;
+&lt;style&gt;
+body { font-family: Arial; margin: 0; }
+header { background: #222; color: white; text-align: center; padding: 2vh; }
+.banner { height: 25vh; background: purple; color: white; text-align: center; font-size: 3vw; padding-top: 8vh; box-sizing: border-box; }
+.news { width: 31%; float: left; background: #eee; margin: 1%; padding: 1%; box-sizing: border-box; }
+
+@media (max-width: 800px) {
+  .news { width: 48%; }
+}
+@media (max-width: 500px) {
+  .news { width: 98%; }
+  .banner { font-size: 6vw; }
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;&lt;h1&gt;Daily News&lt;/h1&gt;&lt;/header&gt;
+&lt;div class=&quot;banner&quot;&gt;Chitkara students win hackathon&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Tech&lt;/h3&gt;&lt;p&gt;New AI chip announced.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Sports&lt;/h3&gt;&lt;p&gt;India wins the series.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Education&lt;/h3&gt;&lt;p&gt;New curriculum announced.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Business&lt;/h3&gt;&lt;p&gt;Markets close higher.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Science&lt;/h3&gt;&lt;p&gt;Probe sends asteroid images.&lt;/p&gt;&lt;/div&gt;
+&lt;div class=&quot;news&quot;&gt;&lt;h3&gt;Health&lt;/h3&gt;&lt;p&gt;Walking is good for health.&lt;/p&gt;&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</body>
+</html>
